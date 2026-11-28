@@ -1,0 +1,4 @@
+interface:
+  display_name: "UO AIGC Model Image Processor Outside Prompt"
+  short_description: "Batch process UO apparel images with auditable external prompt sources."
+  default_prompt: "Read the spreadsheet tasks, classify SKU images, and use verified custom steps with explicit prompt-source records before generation."
